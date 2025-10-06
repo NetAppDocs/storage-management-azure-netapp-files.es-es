@@ -1,0 +1,17 @@
+= Se requiere nuevo permiso
+:allow-uri-read: 
+
+
+
+
+=== Se requiere nuevo permiso
+
+Ahora se requiere el siguiente permiso para administrar volúmenes de Azure NetApp Files desde BlueXP:
+
+Microsoft.Network/virtualNetworks/subnets/read
+
+Este permiso es necesario para leer una subred de red virtual.
+
+Si actualmente administra Azure NetApp Files desde BlueXP, debe agregar este permiso al rol personalizado asociado con la aplicación Microsoft Entra que creó anteriormente.
+
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Aprenda a configurar una aplicación Microsoft Entra y a ver los permisos de roles personalizados"] .

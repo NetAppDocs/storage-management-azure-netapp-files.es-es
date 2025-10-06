@@ -1,0 +1,13 @@
+= Compatibilidad con plantillas de volumen
+:allow-uri-read: 
+
+
+
+
+=== Compatibilidad con plantillas de volumen
+
+Un nuevo servicio de Plantillas de aplicación le permite configurar una plantilla de volumen para Azure NetApp Files.  La plantilla debería facilitar su trabajo porque ciertos parámetros de volumen ya estarán definidos en la plantilla, como el grupo de capacidad, el tamaño, el protocolo, la red virtual y la subred donde debe residir el volumen, y más.  Cuando un parámetro ya está predefinido, puedes pasar al siguiente parámetro de volumen.
+
+* https://docs.netapp.com/us-en/bluexp-remediation/concept-resource-templates.html["Obtenga información sobre las plantillas de aplicación y cómo puede usarlas en su entorno"^]
+* https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-create-volumes.html["Aprenda a crear un volumen de Azure NetApp Files a partir de una plantilla"]
+

@@ -1,0 +1,27 @@
+---
+sidebar: sidebar 
+permalink: task-remove-system.html 
+keywords: remove azure netapp files, remove anf, remove working environment, system, netapp console 
+summary: Descubra cómo eliminar Azure NetApp Files de la consola de NetApp .  No elimina su cuenta ni sus volúmenes de Azure NetApp Files .  Puede volver a agregar Azure NetApp Files a la consola en cualquier momento. 
+---
+= Eliminar Azure NetApp Files de la consola de NetApp
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Puede eliminar un sistema de Azure NetApp Files desde la consola de NetApp .  Quitar el sistema de Azure NetApp Files no elimina su cuenta de Azure NetApp Files , sus grupos de capacidad ni sus volúmenes.  Puede volver a agregar Azure NetApp Files a la consola en cualquier momento.
+
+.Pasos
+. Abra el sistema de Azure NetApp Files .
+. En la parte superior derecha de la página, seleccione los tres puntos `...` Luego, *Eliminar Azure NetApp Files*.
+
+
+image:screenshot-remove-system.png["Una captura de pantalla que muestra la opción para eliminar un sistema de Azure NetApp Files ."]
+
+. En el cuadro de diálogo emergente, seleccione *Eliminar* para confirmar que desea eliminar el sistema.
+

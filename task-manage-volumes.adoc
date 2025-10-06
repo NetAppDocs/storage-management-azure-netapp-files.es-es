@@ -1,0 +1,76 @@
+---
+sidebar: sidebar 
+permalink: task-manage-volumes.html 
+keywords: azure netapp files, delete volumes, delete nfs volumes, netapp account, capacity pool, change service level 
+summary: Después de configurar su sistema, puede administrar cuentas de Azure NetApp Files , grupos de capacidad, volúmenes e instantáneas. 
+---
+= Administrar volúmenes existentes
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Puede administrar volúmenes existentes a medida que cambian sus necesidades de almacenamiento.  Puede editar volúmenes, cambiar el nivel de servicio de un volumen, administrar copias instantáneas y eliminar volúmenes.
+
+
+
+== Editar el tamaño y las etiquetas de un volumen
+
+Después de crear un volumen, puede modificar su tamaño y etiquetas en cualquier momento.
+
+.Pasos
+. Abra el sistema.
+. Coloque el cursor sobre el volumen y seleccione *Editar*.
+. Modifique el tamaño y las etiquetas según sea necesario.
+. Seleccione *Aplicar*.
+
+
+
+
+== Cambiar el nivel de servicio del volumen
+
+Después de crear un volumen, puede cambiar el nivel de servicio en cualquier momento siempre que el grupo de capacidad de destino ya exista.
+
+.Pasos
+. Abra el sistema.
+. Coloque el cursor sobre el volumen y seleccione *Cambiar nivel de servicio*.
+. Seleccione el grupo de capacidad que proporciona el nivel de servicio que desea.
+. Seleccione *Cambiar*.
+
+
+.Resultado
+El volumen se mueve al otro grupo de capacidad sin ningún impacto en el volumen.
+
+
+
+== Administrar copias de instantáneas
+
+Las copias instantáneas proporcionan una copia de su volumen en un momento determinado.  Cree copias instantáneas, restaure los datos en un nuevo volumen y elimine copias instantáneas.
+
+.Pasos
+. Abra el sistema.
+. Coloque el cursor sobre el volumen y elija una de las opciones disponibles para administrar copias instantáneas:
++
+** *Crear una copia instantánea*
+** *Revertir el volumen a instantánea*
+** *Eliminar una copia instantánea*
+
+
+. Siga las instrucciones para completar la acción seleccionada.
+
+
+
+
+== Eliminar volúmenes
+
+Elimina los volúmenes que ya no necesitas.
+
+.Pasos
+. Abra el sistema.
+. Coloque el cursor sobre el volumen y luego seleccione *Eliminar*.
+. Confirme que desea eliminar el volumen.
+

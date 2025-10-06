@@ -1,0 +1,81 @@
+---
+sidebar: sidebar 
+permalink: concept-azure-netapp-files.html 
+keywords: azure netapp files, cost, price, features, azure netapp files features, anf, supported regions, azure regions, azure netapp files regions 
+summary: Azure NetApp Files permite a las empresas migrar y ejecutar sus aplicaciones esenciales para el negocio, sensibles a la latencia y con alto rendimiento en Azure sin necesidad de refactorizar para la nube. 
+---
+= Obtenga más información sobre Azure NetApp Files
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Azure NetApp Files permite a las empresas migrar y ejecutar sus aplicaciones esenciales para el negocio, sensibles a la latencia y con alto rendimiento en Azure sin necesidad de refactorizar para la nube.
+
+
+
+== Funciones
+
+* La compatibilidad con múltiples protocolos permite que las aplicaciones Linux y Windows se ejecuten sin problemas en Azure.
+* Los niveles de rendimiento múltiples permiten una estrecha alineación con los requisitos de rendimiento de la carga de trabajo.
+* Las certificaciones líderes, incluidas SAP HANA, GDPR y HIPAA, permiten la migración de las cargas de trabajo más exigentes a Azure.
+
+
+
+
+=== Funciones adicionales en la consola de NetApp
+
+* Migre datos NFS o SMB a Azure NetApp Files directamente desde la consola de NetApp .  Las migraciones de datos están impulsadas por NetApp Copy and Sync.
++
+https://docs.netapp.com/us-en/bluexp-copy-sync/concept-cloud-sync.html["Obtenga más información sobre Copiar y sincronizar"^]
+
+* Mediante tecnología impulsada por Inteligencia Artificial (IA), NetApp Data Classification puede ayudarlo a comprender el contexto de los datos e identificar datos confidenciales que residen en sus cuentas de Azure NetApp Files .
++
+https://docs.netapp.com/us-en/bluexp-classification/concept-cloud-compliance.html["Obtenga más información sobre la clasificación de datos"^]
+
+
+
+
+
+== Consola de NetApp
+
+Se puede acceder a Azure NetApp Files a través de la consola de NetApp .
+
+La consola de NetApp proporciona una gestión centralizada de los servicios de datos y almacenamiento de NetApp en entornos locales y en la nube a nivel empresarial. La consola es necesaria para acceder y utilizar los servicios de datos de NetApp . Como interfaz de administración, le permite administrar muchos recursos de almacenamiento desde una sola interfaz. Los administradores de la consola pueden controlar el acceso al almacenamiento y los servicios para todos los sistemas dentro de la empresa.
+
+No necesita una licencia o suscripción para comenzar a usar NetApp Console y solo incurre en cargos cuando necesita implementar agentes de Console en su nube para garantizar la conectividad con sus sistemas de almacenamiento o servicios de datos de NetApp . Sin embargo, algunos servicios de datos de NetApp accesibles desde la consola requieren licencia o suscripción.
+
+Obtenga más información sobre ellink:https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["Consola de NetApp"^] .
+
+
+
+== Costo
+
+https://azure.microsoft.com/pricing/details/netapp/["Ver precios de Azure NetApp Files"^]
+
+La suscripción y la facturación las mantiene el servicio Azure NetApp Files , no la consola.
+
+
+
+== Regiones compatibles
+
+https://bluexp.netapp.com/cloud-volumes-global-regions["Ver regiones de Azure compatibles"^]
+
+
+
+== Obtener ayuda
+
+Para problemas de soporte técnico asociados con Azure NetApp Files, use el portal de Azure para registrar una solicitud de soporte a Microsoft.  Seleccione su suscripción de Microsoft asociada y seleccione el nombre del servicio * Azure NetApp Files* en *Almacenamiento*.  Proporcione la información restante necesaria para crear su solicitud de soporte de Microsoft.
+
+
+
+== Enlaces relacionados
+
+* link:https://bluexp.netapp.com/azure-netapp-files["Sitio web de la consola de NetApp : Azure NetApp Files"^]
+* link:https://learn.microsoft.com/azure/azure-netapp-files/["Documentación de Azure NetApp Files"^]
+* link:https://docs.netapp.com/us-en/bluexp-copy-sync/index.html["Copiar y sincronizar documentación"^]
+

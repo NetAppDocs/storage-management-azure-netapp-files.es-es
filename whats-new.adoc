@@ -1,0 +1,121 @@
+---
+sidebar: sidebar 
+permalink: whats-new.html 
+keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, netapp console' 
+summary: Conozca las novedades sobre la compatibilidad de Azure NetApp Files en la consola de NetApp . 
+---
+= Qué hay de nuevo
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Descubra las novedades de Azure NetApp Files en la consola de NetApp .
+
+
+
+== 6 de octubre de 2025
+
+
+
+=== BlueXP ahora es NetApp Console
+
+BlueXP ha sido renombrado y rediseñado para reflejar mejor su función en la gestión de su infraestructura de datos.
+
+La consola de NetApp proporciona una gestión centralizada de servicios de almacenamiento y datos en entornos locales y en la nube a nivel empresarial, brindando información en tiempo real, flujos de trabajo más rápidos y una administración simplificada.
+
+Para obtener más detalles sobre lo que ha cambiado, consulte la https://docs.netapp.com/us-en/bluexp-relnotes/index.html["Notas de la versión de la consola de NetApp"] .
+
+
+
+== 13 de enero de 2025
+
+
+
+=== Las funciones de red ahora son compatibles con BlueXP
+
+Al configurar un volumen en Azure NetApp Files desde BlueXP, ahora puede indicar características de red.  Esto se alinea con la funcionalidad disponible en Azure NetApp Files nativos.
+
+
+
+== 12 de junio de 2024
+
+
+
+=== Se requiere nuevo permiso
+
+Ahora se requiere el siguiente permiso para administrar volúmenes de Azure NetApp Files desde BlueXP:
+
+Microsoft.Network/virtualNetworks/subnets/read
+
+Este permiso es necesario para leer una subred de red virtual.
+
+Si actualmente administra Azure NetApp Files desde BlueXP, debe agregar este permiso al rol personalizado asociado con la aplicación Microsoft Entra que creó anteriormente.
+
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Aprenda a configurar una aplicación Microsoft Entra y a ver los permisos de roles personalizados"] .
+
+
+
+== 22 de abril de 2024
+
+
+
+=== Las plantillas de volumen ya no son compatibles
+
+Ya no es posible crear un volumen a partir de una plantilla. Esta acción estaba asociada con el servicio de remediación BlueXP , que ya no está disponible.
+
+
+
+== 11 de abril de 2021
+
+
+
+=== Compatibilidad con plantillas de volumen
+
+Un nuevo servicio de Plantillas de aplicación le permite configurar una plantilla de volumen para Azure NetApp Files.  La plantilla debería facilitar su trabajo porque ciertos parámetros de volumen ya estarán definidos en la plantilla, como el grupo de capacidad, el tamaño, el protocolo, la red virtual y la subred donde debe residir el volumen, y más.  Cuando un parámetro ya está predefinido, puedes pasar al siguiente parámetro de volumen.
+
+
+
+== 8 de marzo de 2021
+
+
+
+=== Cambiar dinámicamente los niveles de servicio
+
+Ahora puede cambiar dinámicamente el nivel de servicio de un volumen para satisfacer las necesidades de carga de trabajo y optimizar sus costos.  El volumen se mueve al otro grupo de capacidad sin ningún impacto en el volumen.
+
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-manage-volumes.html#change-the-volumes-service-level["Aprenda a cambiar el nivel de servicio de un volumen"] .
+
+
+
+== 3 de agosto de 2020
+
+
+
+=== Configuración y administración de Azure NetApp Files
+
+Configure y administre Azure NetApp Files directamente desde Cloud Manager.  Después de crear un sistema de Azure NetApp Files , puede completar las siguientes tareas:
+
+* Crear volúmenes NFS y SMB.
+* Administrar grupos de capacidad e instantáneas de volumen
++
+Cloud Manager le permite crear, eliminar y restaurar instantáneas de volumen.  También puede crear nuevos grupos de capacidad y especificar sus niveles de servicio.
+
+* Edite un volumen cambiando su tamaño y administrando etiquetas.
+
+
+La capacidad de crear y administrar Azure NetApp Files directamente desde Cloud Manager reemplaza la funcionalidad de migración de datos anterior.
+
+
+
+== 5 de abril de 2020
+
+
+
+=== Migración de datos a Azure NetApp Files
+
+Ahora puede migrar datos NFS o SMB a Azure NetApp Files directamente desde Cloud Manager.  Las sincronizaciones de datos están impulsadas por la BlueXP copy and sync.

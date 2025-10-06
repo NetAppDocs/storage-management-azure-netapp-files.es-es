@@ -1,0 +1,87 @@
+---
+sidebar: sidebar 
+permalink: task-create-volumes.html 
+keywords: azure netapp files, create volumes, create nfs volumes, netapp account, capacity pool, create capacity pool, mount path, get mount path, find mount path, mount volume 
+summary: Después de configurar el sistema, puede crear cuentas, grupos de capacidad y volúmenes de Azure NetApp Files . 
+---
+= Crear y montar volúmenes
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Después de configurar el sistema, puede crear cuentas, grupos de capacidad y volúmenes de Azure NetApp Files .
+
+
+
+== Crear volúmenes
+
+Puede crear volúmenes NFS o SMB en una cuenta de Azure NetApp Files nueva o existente.
+
+.Antes de empezar
+* Si desea utilizar SMB, debe tener configurado DNS y Active Directory.
+* Al planificar la creación de un volumen SMB, debe tener un servidor Windows Active Directory disponible al cual pueda conectarse.  Introducirás esta información al crear el volumen.
+
+
+.Pasos
+. Abra el sistema de Azure NetApp Files .
+. Seleccione *Agregar nuevo volumen*.
+. Proporcione la información requerida en cada página:
++
+** *Cuenta de Azure NetApp Files *: elija una cuenta de Azure NetApp Files existente o cree una cuenta nueva.  Al crear una cuenta nueva, también debe seleccionar el grupo de recursos.  Puede utilizar un grupo de recursos existente o crear uno nuevo.
++
+image:screenshot_anf_create_account.png["Una captura de pantalla de los campos necesarios para crear una cuenta de Azure NetApp Files , que incluye un nombre, una suscripción de Azure, una ubicación y un grupo de recursos."]
+
+** *Grupo de capacidad*: seleccione un grupo de capacidad existente o cree uno nuevo.
++
+Si crea un nuevo grupo de capacidad, especifique el tamaño y https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-service-levels["nivel de servicio"^] .
+
++
+El tamaño mínimo para un grupo de capacidad es 1 TB.
+
++
+image:screenshot-create-capacity-pool.png["Captura de pantalla del menú para crear un grupo de capacidad."]
+
+** *Detalles y etiquetas*: ingrese el nombre y el tamaño del volumen, la red virtual y la subred donde debe residir el volumen y, opcionalmente, especifique etiquetas para el volumen.  Seleccione red *Estándar* o *Básica*.  *Estándar* admite funciones de red virtual (VNet), mientras que *Básico* tiene límites de IP reducidos y no tiene funciones de VNet adicionales para el volumen. Para obtener más información, consulte link:https://learn.microsoft.com/azure/azure-netapp-files/configure-network-features["Configurar las funciones de red"^] .
++
+image:screenshot-create-volume.gif["Captura de pantalla de las opciones de creación de volumen."]
+
+** *Protocolo*: Elija el protocolo NFS o SMB e ingrese la información requerida.
++
+Si elige NFS, debe ingresar la *Ruta de volumen*, elegir la *Versión de NFS* y configurar la *Política de exportación*.
+
++
+image:screenshot-protocol-nfs.png["Una captura de pantalla de los campos necesarios para configurar un volumen NFS."]
+
++
+Si elige SMB, debe ingresar la **Ruta de volumen** y luego configurar la conectividad SMB con la **Dirección IP principal de DNS** y los detalles de configuración de Active Directory.
+
++
+image:screenshot-protocol-smb.png["Una captura de pantalla de los campos necesarios para configurar un volumen SMB."]
+
+
+
+. Si desea que este volumen se cree a partir de una instantánea de un volumen existente, seleccione la instantánea en la lista desplegable Nombre de instantánea.
+. Seleccione *Agregar volumen*.
+. Después de crear el volumen, debe proceder a<<Volúmenes de montaje,montar el volumen de la nube>> .
+
+
+
+
+== Volúmenes de montaje
+
+Acceda a las instrucciones de montaje desde la consola de NetApp para poder montar el volumen en un host.
+
+.Pasos
+. En la consola de NetApp , abra el sistema Azure NetApp Files .
+. Mueva el cursor sobre el volumen y luego seleccione los tres puntos `...` junto al estado del volumen.
+. Seleccione **Montar el volumen**.
++
+image:screenshot-volume-options.png["Una captura de pantalla de las operaciones disponibles cuando pasa el cursor sobre un volumen."]
+
+. Siga las instrucciones para montar el volumen.
+
