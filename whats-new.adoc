@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, netapp console' 
-summary: Conozca las novedades sobre la compatibilidad de Azure NetApp Files en la consola de NetApp . 
+summary: Conozca las novedades sobre la compatibilidad de Azure NetApp Files en la NetApp Console. 
 ---
 = Qué hay de nuevo
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: Conozca las novedades sobre la compatibilidad de Azure NetApp Files en 
 
 
 [role="lead"]
-Descubra las novedades de Azure NetApp Files en la consola de NetApp .
+Descubra las novedades de Azure NetApp Files en la NetApp Console.
 
 
 
@@ -26,9 +26,9 @@ Descubra las novedades de Azure NetApp Files en la consola de NetApp .
 
 BlueXP ha sido renombrado y rediseñado para reflejar mejor su función en la gestión de su infraestructura de datos.
 
-La consola de NetApp proporciona una gestión centralizada de servicios de almacenamiento y datos en entornos locales y en la nube a nivel empresarial, brindando información en tiempo real, flujos de trabajo más rápidos y una administración simplificada.
+La NetApp Console proporciona una gestión centralizada de servicios de almacenamiento y datos en entornos locales y en la nube a nivel empresarial, brindando información en tiempo real, flujos de trabajo más rápidos y una administración simplificada.
 
-Para obtener más detalles sobre lo que ha cambiado, consulte la https://docs.netapp.com/us-en/bluexp-relnotes/index.html["Notas de la versión de la consola de NetApp"] .
+Para obtener más detalles sobre lo que ha cambiado, consulte la https://docs.netapp.com/us-en/bluexp-relnotes/index.html["Notas de la versión de la NetApp Console"] .
 
 
 
@@ -38,7 +38,7 @@ Para obtener más detalles sobre lo que ha cambiado, consulte la https://docs.ne
 
 === Las funciones de red ahora son compatibles con BlueXP
 
-Al configurar un volumen en Azure NetApp Files desde BlueXP, ahora puede indicar características de red.  Esto se alinea con la funcionalidad disponible en Azure NetApp Files nativos.
+Al configurar un volumen en Azure NetApp Files desde BlueXP, ahora puede indicar características de red. Esto se alinea con la funcionalidad disponible en Azure NetApp Files nativos.
 
 
 

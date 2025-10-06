@@ -74,10 +74,10 @@ image:screenshot-protocol-smb.png["Una captura de pantalla de los campos necesar
 
 == Volúmenes de montaje
 
-Acceda a las instrucciones de montaje desde la consola de NetApp para poder montar el volumen en un host.
+Acceda a las instrucciones de montaje desde la NetApp Console para poder montar el volumen en un host.
 
 .Pasos
-. En la consola de NetApp , abra el sistema Azure NetApp Files .
+. En la NetApp Console, abra el sistema de Azure NetApp Files .
 . Mueva el cursor sobre el volumen y luego seleccione los tres puntos `...` junto al estado del volumen.
 . Seleccione **Montar el volumen**.
 +

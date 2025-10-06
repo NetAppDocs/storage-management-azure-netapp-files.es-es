@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-set-up-azure-ad.html 
 keywords: azure netapp files, azure netapp files permissions, azure permissions, active directory, application, ad application, ad app, app, service principal 
-summary: La consola de NetApp necesita permisos para configurar y administrar Azure NetApp Files.  Puede otorgar los permisos necesarios a una cuenta de Azure creando y configurando una aplicación Microsoft Entra y obteniendo las credenciales de Azure que necesita la consola. 
+summary: La NetApp Console necesita permisos para configurar y administrar Azure NetApp Files.  Puede otorgar los permisos necesarios a una cuenta de Azure creando y configurando una aplicación Microsoft Entra y obteniendo las credenciales de Azure que necesita la consola. 
 ---
 = Configurar una aplicación Microsoft Entra
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: La consola de NetApp necesita permisos para configurar y administrar Az
 
 
 [role="lead"]
-La consola de NetApp necesita permisos para configurar y administrar Azure NetApp Files.  Puede otorgar los permisos necesarios a una cuenta de Azure creando y configurando una aplicación Microsoft Entra y obteniendo las credenciales de Azure que necesita la consola.
+La NetApp Console necesita permisos para configurar y administrar Azure NetApp Files.  Puede otorgar los permisos necesarios a una cuenta de Azure creando y configurando una aplicación Microsoft Entra y obteniendo las credenciales de Azure que necesita la consola.
 
 
 
@@ -146,7 +146,7 @@ Cuando crea el sistema Azure NetApp Files , se le solicita que seleccione las cr
 . En la navegación izquierda de la Consola, seleccione **Administración** > **Credenciales**.
 . Seleccione *Agregar credenciales* y siga los pasos del asistente.
 +
-.. *Ubicación de credenciales*: seleccione *Microsoft Azure > Consola de NetApp *.
+.. *Ubicación de credenciales*: seleccione *Microsoft Azure > NetApp Console*.
 .. *Definir credenciales*: ingrese información sobre la entidad de servicio de Microsoft Entra que otorga los permisos necesarios:
 +
 *** Secreto del cliente

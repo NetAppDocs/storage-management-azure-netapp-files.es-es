@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-create-system.html 
 keywords: azure netapp files, create working environment, working environment, system, netapp console 
-summary: Después de configurar una aplicación Microsoft Entra, cree un sistema Azure NetApp Files en la consola de NetApp para poder comenzar a crear los volúmenes que necesita. 
+summary: Después de configurar una aplicación Microsoft Entra, cree un sistema Azure NetApp Files en la NetApp Console para poder comenzar a crear los volúmenes que necesita. 
 ---
-= Cree un sistema de Azure NetApp Files en la consola de NetApp
+= Cree un sistema de Azure NetApp Files en la NetApp Console
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: Después de configurar una aplicación Microsoft Entra, cree un sistema
 
 
 [role="lead"]
-Después de configurar una aplicación Microsoft Entra y agregar las credenciales a la consola de NetApp , cree un sistema de Azure NetApp Files para poder comenzar a crear los volúmenes que necesita.
+Después de configurar una aplicación Microsoft Entra y agregar las credenciales a la NetApp Console, cree un sistema de Azure NetApp Files para poder comenzar a crear los volúmenes que necesita.
 
 .Pasos
 . Desde la página Sistemas, seleccione *Agregar sistema*.

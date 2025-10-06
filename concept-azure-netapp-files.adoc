@@ -27,9 +27,9 @@ Azure NetApp Files permite a las empresas migrar y ejecutar sus aplicaciones ese
 
 
 
-=== Funciones adicionales en la consola de NetApp
+=== Funciones adicionales en la NetApp Console
 
-* Migre datos NFS o SMB a Azure NetApp Files directamente desde la consola de NetApp .  Las migraciones de datos están impulsadas por NetApp Copy and Sync.
+* Migre datos NFS o SMB a Azure NetApp Files directamente desde la NetApp Console.  Las migraciones de datos están impulsadas por NetApp Copy and Sync.
 +
 https://docs.netapp.com/us-en/bluexp-copy-sync/concept-cloud-sync.html["Obtenga más información sobre Copiar y sincronizar"^]
 
@@ -41,15 +41,15 @@ https://docs.netapp.com/us-en/bluexp-classification/concept-cloud-compliance.htm
 
 
 
-== Consola de NetApp
+== NetApp Console
 
-Se puede acceder a Azure NetApp Files a través de la consola de NetApp .
+Se puede acceder a Azure NetApp Files a través de la NetApp Console.
 
-La consola de NetApp proporciona una gestión centralizada de los servicios de datos y almacenamiento de NetApp en entornos locales y en la nube a nivel empresarial. La consola es necesaria para acceder y utilizar los servicios de datos de NetApp . Como interfaz de administración, le permite administrar muchos recursos de almacenamiento desde una sola interfaz. Los administradores de la consola pueden controlar el acceso al almacenamiento y los servicios para todos los sistemas dentro de la empresa.
+La NetApp Console proporciona una gestión centralizada de los servicios de datos y almacenamiento de NetApp en entornos locales y en la nube a nivel empresarial. La consola es necesaria para acceder y utilizar los servicios de datos de NetApp . Como interfaz de administración, le permite administrar muchos recursos de almacenamiento desde una sola interfaz. Los administradores de la consola pueden controlar el acceso al almacenamiento y los servicios para todos los sistemas dentro de la empresa.
 
 No necesita una licencia o suscripción para comenzar a usar NetApp Console y solo incurre en cargos cuando necesita implementar agentes de Console en su nube para garantizar la conectividad con sus sistemas de almacenamiento o servicios de datos de NetApp . Sin embargo, algunos servicios de datos de NetApp accesibles desde la consola requieren licencia o suscripción.
 
-Obtenga más información sobre ellink:https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["Consola de NetApp"^] .
+Obtenga más información sobre ellink:https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["NetApp Console"^] .
 
 
 
@@ -75,7 +75,7 @@ Para problemas de soporte técnico asociados con Azure NetApp Files, use el port
 
 == Enlaces relacionados
 
-* link:https://bluexp.netapp.com/azure-netapp-files["Sitio web de la consola de NetApp : Azure NetApp Files"^]
+* link:https://bluexp.netapp.com/azure-netapp-files["Sitio web de la NetApp Console : Azure NetApp Files"^]
 * link:https://learn.microsoft.com/azure/azure-netapp-files/["Documentación de Azure NetApp Files"^]
 * link:https://docs.netapp.com/us-en/bluexp-copy-sync/index.html["Copiar y sincronizar documentación"^]
 
