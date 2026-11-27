@@ -18,6 +18,7 @@ Después de configurar el sistema, puede crear cuentas, grupos de capacidad y vo
 
 
 
+[[create-volumes]]
 == Crear volúmenes
 
 Puede crear volúmenes NFS o SMB en una cuenta de Azure NetApp Files nueva o existente.
@@ -72,6 +73,7 @@ image:screenshot-protocol-smb.png["Una captura de pantalla de los campos necesar
 
 
 
+[[mount-volumes]]
 == Volúmenes de montaje
 
 Acceda a las instrucciones de montaje desde la NetApp Console para poder montar el volumen en un host.

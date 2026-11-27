@@ -18,6 +18,7 @@ Puede administrar volúmenes existentes a medida que cambian sus necesidades de 
 
 
 
+[[edit-a-volumes-size-and-tags]]
 == Editar el tamaño y las etiquetas de un volumen
 
 Después de crear un volumen, puede modificar su tamaño y etiquetas en cualquier momento.
@@ -31,6 +32,7 @@ Después de crear un volumen, puede modificar su tamaño y etiquetas en cualquie
 
 
 
+[[change-the-volumes-service-level]]
 == Cambiar el nivel de servicio del volumen
 
 Después de crear un volumen, puede cambiar el nivel de servicio en cualquier momento siempre que el grupo de capacidad de destino ya exista.
@@ -47,6 +49,7 @@ El volumen se mueve al otro grupo de capacidad sin ningún impacto en el volumen
 
 
 
+[[manage-snapshot-copies]]
 == Administrar copias de instantáneas
 
 Las copias instantáneas proporcionan una copia de su volumen en un momento determinado.  Cree copias instantáneas, restaure los datos en un nuevo volumen y elimine copias instantáneas.
@@ -65,6 +68,7 @@ Las copias instantáneas proporcionan una copia de su volumen en un momento dete
 
 
 
+[[delete-volumes]]
 == Eliminar volúmenes
 
 Elimina los volúmenes que ya no necesitas.
